@@ -1,0 +1,94 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f8ffae 0%, #43c6ac 100%);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+.container {
+    max-width: 540px;
+    margin: 48px auto;
+    background: #fffbe7;
+    padding: 36px 48px;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+}
+h1 {
+    text-align: center;
+    color: #ff6f61;
+    font-size: 2.2em;
+    margin-bottom: 10px;
+}
+h2 {
+    text-align: center;
+    color: #43c6ac;
+    margin-top: 24px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 24px;
+}
+input, select, button {
+    padding: 10px 12px;
+    border-radius: 7px;
+    border: 1px solid #ffe082;
+    font-size: 1.05rem;
+}
+input[type="time"] {
+    background: #fffde7;
+    border: 1px solid #ffd54f;
+}
+button {
+    background: linear-gradient(90deg, #43c6ac 0%, #f8ffae 100%);
+    color: #2d3a4b;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s, color 0.2s;
+    box-shadow: 0 2px 8px rgba(67,198,172,0.08);
+}
+button:hover {
+    background: linear-gradient(90deg, #ffb347 0%, #ff6f61 100%);
+    color: #fff;
+}
+#homeworkList {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 24px;
+}
+#homeworkList li {
+    background: #e3eafc;
+    margin-bottom: 10px;
+    padding: 10px 16px;
+    border-radius: 7px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.08em;
+    box-shadow: 0 1px 4px rgba(67,198,172,0.07);
+}
+#homeworkList li button {
+    background: #ff6f61;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 0.95em;
+    margin-left: 10px;
+    box-shadow: none;
+}
+#homeworkList li button:hover {
+    background: #43c6ac;
+    color: #fffbe7;
+}
+#schedule {
+    background: #f0f7ff;
+    padding: 18px;
+    border-radius: 10px;
+    min-height: 40px;
+    color: #2d3a4b;
+    margin-top: 18px;
+    font-size: 1.1em;
+}

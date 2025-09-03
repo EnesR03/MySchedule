@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework Scheduler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="menu-tab" style="position:fixed;left:0;top:0;height:100vh;width:70px;background:linear-gradient(180deg,#43c6ac 0%,#f8ffae 100%);display:flex;flex-direction:column;align-items:center;z-index:10000;box-shadow:2px 0 12px rgba(67,198,172,0.08);">
+        <button id="menuHome" title="Home" style="background:none;border:none;margin:30px 0 18px 0;cursor:pointer;outline:none;">
+            <svg width="32" height="32" fill="#2d3a4b" viewBox="0 0 24 24"><path d="M12 3l9 9-1.5 1.5L18 12.5V20a1 1 0 0 1-1 1h-3v-5h-2v5H7a1 1 0 0 1-1-1v-7.5l-1.5 1.5L3 12l9-9z"/></svg>
+        </button>
+        <button id="menuHomework" title="Homework" style="background:none;border:none;margin:0 0 18px 0;cursor:pointer;outline:none;">
+            <svg width="30" height="30" fill="#2d3a4b" viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm0 16H5V5h14v14zm-2-8H7v2h10v-2z"/></svg>
+        </button>
+    </div>
+    <div class="container" style="margin-left:90px;">
+        <h1>AI Homework Scheduler</h1>
+        <div id="currentTimeDisplay" style="display:flex;justify-content:center;align-items:center;margin-bottom:18px;gap:10px;font-weight:bold;color:#43c6ac;font-size:1.1em;"></div>
+        <form id="homeworkForm">
+            <label for="subject">Subject:</label>
+            <select id="subject" name="subject" required>
+                <option value="">Select subject</option>
+                <option value="Math">Math</option>
+                <option value="English">English</option>
+                <option value="History">History</option>
+                <option value="Geography">Geography</option>
+                <option value="Art">Art</option>
+                <option value="Music">Music</option>
+                <option value="PE">PE</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Physics">Physics</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Biology">Biology</option>
+                <option value="German Language">German Language</option>
+            </select>
+            <label for="difficulty">Difficulty:</label>
+            <select id="difficulty" name="difficulty" required>
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard">Hard</option>
+            </select>
+            <button type="button" onclick="addHomework()">Add Homework</button>
+        </form>
+        <h2>Homework List</h2>
+        <ul id="homeworkList"></ul>
+        <div style="display:flex;justify-content:center;margin-top:18px;margin-bottom:10px;">
+            <button id="generateScheduleBtn" onclick="replaceWithSchedule()" style="min-width:220px;">Generate AI Schedule</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
